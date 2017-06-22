@@ -24,6 +24,6 @@
 
 <em>A<sub>t+1</sub></em> - The next action, which could be chosen using an &epsilon;-greedy method. If <em>&epsilon;=0</em>, then the method is the same as Q-Learning with <em>&epsilon;=0</em>.
 
-<b>Expected Sarsa Only Components</emb
+<b>Expected Sarsa Only Components</b>
 
 <em>&pi;(a|S<sub>t+1</sub>)</em> - The probability of taking action a, given <em>S<sub>t+1</sub></em>. The action could be chosen as a function of <em>Q(S, a)</em>.
