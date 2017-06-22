@@ -13,3 +13,17 @@ Welcome to the reinforcement_learning wiki!
 <i>Q(S<sub>t</sub>, A<sub>t</sub>) &#8592; Q(S<sub>t</sub>, A<sub>t</sub>) + &alpha;[R<sub>t+1</sub> + &gamma; 	&#120124; Q(S<sub>t+1</sub>, a) - Q(S<sub>t</sub>, A<sub>t</sub>)]</i>
 
 <i>&#8592; Q(S<sub>t</sub>, A<sub>t</sub>) + &alpha;[R<sub>t+1</sub> + &gamma; 	&sum;<sub>a</sub> &pi; (a | S<sub>t+1</sub>) Q(S<sub>t+1</sub>, a) - Q(S<sub>t</sub>, A<sub>t</sub>)]</i>
+
+<b>Common Components</b>
+
+<em>Q(S, a)</em> - State Action function
+
+<em>S<sub>t</sub>, A<sub>t</sub>, R<sub>t+1</sub>, S<sub>t+1</sub>,</em>
+
+<b>SARSA Only Components</b>
+
+<em>A<sub>t+1</sub></em> - The next action, which could be chosen using an &epsilon;-greedy method. If <em>&epsilon;=0</em>, then the method is the same as Q-Learning with <em>&epsilon;=0</em>.
+
+<b>Expected Sarsa Only Components</emb
+
+<em>&pi;(a|S<sub>t+1</sub>)</em> - The probability of taking action a, given <em>S<sub>t+1</sub></em>. The action could be chosen as a function of <em>Q(S, a)</em>.
