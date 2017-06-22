@@ -1,4 +1,4 @@
-Welcome to the reinforcement_learning wiki!
+# A Comparison of Sarsa, Q-Learning and Expected Sarsa
 
 <b>SARSA</b>
 
