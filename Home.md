@@ -27,3 +27,13 @@
 <b>Expected Sarsa Only Components</b>
 
 <em>&pi;(a|S<sub>t+1</sub>)</em> - The probability of taking action a, given <em>S<sub>t+1</sub></em>. The action could be chosen as a function of <em>Q(S, a)</em>.
+
+## How To Fit The Models
+
+### Data
+
+To fit all models, we will need to record:
+
+<em>S<sub>t</sub>, A<sub>t</sub>, R<sub>t+1</sub>, S<sub>t+1</sub>, A<sub>t+1</sub></em>
+
+Note that <em>A<sub>t+1</sub></em> will only be used by SARSA.
