@@ -1,7 +1,9 @@
 Welcome to the reinforcement_learning wiki!
 
-_E = mc ^2^_
+<b>SARSA</b>
 
-<i>hello</i>
+<i>Q(S<sub>t</sub>, A<sub>t</sub>) &#8592; Q(S<sub>t</sub>, A<sub>t</sub>) + &alpha;[R<sub>t+1</sub> + &gamma; Q(S<sub>t+1</sub>, A<sub>t+1</sub>) - Q(S<sub>t</sub>, A<sub>t</sub>)]</i>
 
-<i>Q(S, A) &#8592; Q(S, A) + &alpha;[R + &gamma; Q(S', A') - Q(S, A)]</i>
+<b>Q-Learning</b>
+
+<i>Q(S<sub>t</sub>, A<sub>t</sub>) &#8592; Q(S<sub>t</sub>, A<sub>t</sub>) + &alpha;[R<sub>t+1</sub> + &gamma; max Q(S<sub>t+1</sub>, a) - Q(S<sub>t</sub>, A<sub>t</sub>)]</i>
