@@ -64,4 +64,4 @@ Setup by setting policy <em>&pi;(a|S<sub>t</sub>)</em>
 3. Choose <em>A<sub>t</sub></em>, an action to take, using <em>&pi;(a|S<sub>t</sub>)</em>.
 4. Take action <em>A<sub>t</sub></em>, assigning its value to <em>S<sub>t</sub></em>.
 5. If <em>S<sub>t</sub></em> is terminal, then re-initialise (i.e. start a new episode).
-5. Go back to step 2 and repeat.
+5. Go back to step 2 and repeat this up to some arbitray number.
