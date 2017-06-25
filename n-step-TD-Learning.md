@@ -1,4 +1,4 @@
-The algo is on page 157 of Sutton.
+The n-step sarsa algo is on page 157 of Sutton.
 
 From my previous batch solution ideas for TD(0), we generated big sets of data, storing <em>S<sub>t</sub>, <u>R</u><sub>t+1</sub>, <u>S</u><sub>t+1</sub></em>.
 
