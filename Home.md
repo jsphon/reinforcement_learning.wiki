@@ -1,4 +1,4 @@
-This project aims to create a Python Reinforcement Learning.
+This project aims to create a Python Reinforcement Learning package.
 
 It will focus on <em>sample models</em>, as defined in "Reinforcemnet Learning: An Introduction, Second Edition Draft, 8.1 Models and Planning":
 
